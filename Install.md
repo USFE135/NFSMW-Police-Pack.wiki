@@ -1,4 +1,4 @@
-**Welcome to the NFSMW-Police-Pack wiki!**
+**Welcome to the NFSMW-Police-Pack Install wiki!**
 
 1. To Install the mod pack Go to the releases in CODE and download the ZIP
 
